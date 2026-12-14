@@ -1,4 +1,4 @@
-##  Hey there! 👋 I'm Aryansh
+##  Hey there! 👋 I'm Aryansh Dhakad
 
 ### 🤖 Robotics Enthusiast | Software Developer | AI/ML Explorer
 
